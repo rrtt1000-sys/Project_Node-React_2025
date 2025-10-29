@@ -1,0 +1,43 @@
+.aaa{
+    display: grid;
+    align-items: end;
+    justify-content: center ;
+    text-align: center; 
+    grid-template-rows: 1,2,1;
+    /* /* grid-template-columns: 1fr,2fr,1fr;
+    grid-column:span 2; */
+    /* grid-area: 2; */
+    /* background-color: aqua;*/
+    background-image: url('../../../public/images/img2.jpg'); 
+    /* height: 100vh; */
+}
+.bbb{
+    background-color: rgba(240, 255, 255, 0.635);
+    max-width: 50vw;
+    min-height: 100%;
+    justify-content: center;
+} 
+.carousel-container {
+    position: relative;
+    width: 350px;
+    height: 280px;
+    border: 4px solid white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .carousel-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 1s ease-in-out;
+    opacity: 0;
+    z-index: 0;
+  }
+  
+  .carousel-image.active {
+    opacity: 1;
+    z-index: 1;
+  }

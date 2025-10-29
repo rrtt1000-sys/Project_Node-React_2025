@@ -1,0 +1,4 @@
+316 200 כולל מע"מ פינזי
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow:
