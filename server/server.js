@@ -2,7 +2,7 @@ require("dotenv").config()
 const express = require("express")
 const cors = require("cors")
 const mongoose = require("mongoose")
-
+console.log("MONGO_URI =", process.env.MONGO_URI);
 const corsOption = require("./config/corsOption")
 const conecctDB = require("./config/dbconn")
 const PORT = process.env.PORT || 5004
